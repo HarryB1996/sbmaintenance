@@ -1,0 +1,87 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "SBMaintenance" [ref=e4]:
+        - /url: /
+        - generic [ref=e5]: SBMaintenance
+      - button [ref=e6]:
+        - img [ref=e7]
+  - main [ref=e8]:
+    - generic [ref=e9]:
+      - img "Graffiti Removal in action" [ref=e11]
+      - generic [ref=e13]:
+        - heading "Wellington's Largest Specialist Graffiti Removal Company" [level=1] [ref=e14]
+        - paragraph [ref=e15]: Fast, professional, and effective restoration for commercial and residential properties across the Wellington Region.
+        - generic [ref=e16]:
+          - link "Get a Quote" [ref=e17]:
+            - /url: /contact
+          - link "Call 0800 726 246" [ref=e18]:
+            - /url: tel:0800726246
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - img [ref=e24]
+        - heading "Largest Fleet" [level=3] [ref=e29]
+        - paragraph [ref=e30]: We are the largest specialist graffiti removal company in the Wellington Region, equipped to handle jobs of any size.
+      - generic [ref=e31]:
+        - img [ref=e33]
+        - heading "Specialist Experts" [level=3] [ref=e36]
+        - paragraph [ref=e37]: Our team is trained in advanced removal techniques that protect your surfaces while effectively removing graffiti.
+      - generic [ref=e38]:
+        - img [ref=e40]
+        - heading "Region-Wide Service" [level=3] [ref=e43]
+        - paragraph [ref=e44]: Based in Lower Hutt, we proudly serve the entire Wellington Region with prompt and reliable service.
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - heading "Restoring Your Property to Pristine Condition" [level=2] [ref=e49]
+        - generic [ref=e50]:
+          - paragraph [ref=e51]: SB Maintenance Ltd is a specialist graffiti removal company. We take pride in helping our community maintain clean and professional environments.
+          - paragraph [ref=e52]: Whether you are a local council, commercial business, or residential property owner, we have the expertise and equipment to resolve your graffiti issues quickly.
+        - link "View Our Work" [ref=e54]:
+          - /url: /gallery
+      - img "Graffiti removal work in progress" [ref=e56]
+    - generic [ref=e58]:
+      - heading "Need Grapitti Gone Fast?" [level=2] [ref=e59]
+      - paragraph [ref=e60]: Contact us today for a free quote or emergency removal service.
+      - generic [ref=e61]:
+        - link "Contact Us Now" [ref=e62]:
+          - /url: /contact
+        - link "0800 726 246" [ref=e63]:
+          - /url: tel:0800726246
+  - contentinfo [ref=e64]:
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - heading "SBMaintenance" [level=3] [ref=e67]
+        - paragraph [ref=e68]: Wellington's largest specialist graffiti removal company. Professional, fast, and effective.
+      - generic [ref=e69]:
+        - heading "Contact Us" [level=4] [ref=e70]
+        - list [ref=e71]:
+          - listitem [ref=e72]:
+            - 'link "Phone: 0800 726 246" [ref=e73]':
+              - /url: tel:0800726246
+          - listitem [ref=e74]:
+            - 'link "Mobile: 027 281 0998" [ref=e75]':
+              - /url: tel:0272810998
+          - listitem [ref=e76]:
+            - generic [ref=e77]: Unit 4, 101 Gracefield Road
+            - generic [ref=e78]: Lower Hutt, Wellington
+      - generic [ref=e79]:
+        - heading "Quick Links" [level=4] [ref=e80]
+        - list [ref=e81]:
+          - listitem [ref=e82]:
+            - link "Home" [ref=e83]:
+              - /url: /
+          - listitem [ref=e84]:
+            - link "Gallery" [ref=e85]:
+              - /url: /gallery
+          - listitem [ref=e86]:
+            - link "Get a Quote" [ref=e87]:
+              - /url: /contact
+          - listitem [ref=e88]:
+            - link "Privacy Policy" [ref=e89]:
+              - /url: /privacy
+    - generic [ref=e90]: © 2026 SB Maintenance Ltd. All rights reserved.
+  - alert [ref=e91]
+```

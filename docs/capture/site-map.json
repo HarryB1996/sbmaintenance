@@ -1,0 +1,22 @@
+{
+    "root": "https://www.sbmaintenance.co.nz/",
+    "pages": [
+        {
+            "url": "https://www.sbmaintenance.co.nz/",
+            "title": "Graffiti Removal | SB Maintenance",
+            "last_mod": "2026-01-08"
+        },
+        {
+            "url": "https://www.sbmaintenance.co.nz/page/gallery/",
+            "title": "Gallery",
+            "last_mod": "2026-01-08"
+        },
+        {
+            "url": "https://www.sbmaintenance.co.nz/dashboard/",
+            "title": "Dashboard (Login)",
+            "note": "Discovered via internal link"
+        }
+    ],
+    "robots_txt": "User-agent: * Sitemap: https://www.sbmaintenance.co.nz/sitemap.xml Disallow: /admin$ Disallow: /admin/ Disallow: /users$ Disallow: /users/ Disallow: /tools$ Disallow: /tools/ Disallow: /*.php$ Allow: /",
+    "sitemap_xml": "https://www.sbmaintenance.co.nz/sitemap.xml"
+}
